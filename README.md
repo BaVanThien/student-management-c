@@ -1,8 +1,6 @@
 # Student Management System (C/C++)
 
-A simple console-based student management system written in C (compiled as C++), built as a
-learning project to practice core C programming concepts and embedded-style coding conventions
-(modular file structure, struct-based data modeling, manual string handling, function pointers).
+A simple console-based student management system written in C (compiled as C++), built as a learning project to practice core C programming concepts and embedded-style coding conventions (modular file structure, struct-based data modeling, manual string handling).
 
 ## Features
 
