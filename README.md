@@ -32,6 +32,5 @@ Open `programming_manager_SV.sln` in Visual Studio and build/run (Windows, due t
 
 ## Notes
 
-This project was originally written as a single file and later refactored into separate
-modules grouped by responsibility (I/O, CRUD, search, sort, utilities) to improve readability
-and maintainability — a structure inspired by embedded software development practices.
+This project is a work in progress and is being actively refactored and optimized
+(improving code structure, naming conventions, and adding remaining features ).
