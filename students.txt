@@ -1,0 +1,2 @@
+name: ba van thien         | brithYear: 2000 | hometown: khanh hoa
+ | faculty: dien tu vien | entryScor: 10.00 | gpg: 8.00
